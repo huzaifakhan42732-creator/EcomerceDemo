@@ -1,0 +1,19 @@
+# IDE / Editor
+.vscode/
+.idea/
+
+# cache
+.cache/
+.parcel-cache/
+
+# test coverage
+/coverage
+
+# temporary files
+*.tmp
+*.temp
+
+# lock files (optional – keep if team requires)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
